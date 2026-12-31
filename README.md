@@ -42,14 +42,12 @@ Meine Leidenschaft gilt der Softwareentwicklung, neuen Technologien und kreative
   - Englisch – gute berufsbezogene Kenntnisse
 - 📫 Kontakt: [E-Mail](mailto:alirr@ukr.net)
 ---
-
+<!-- 
 ### 🏆Github Profile Trophy
 
-[![trophy](https://github-profile-trophy.vercel.app/?username=YelyzavetaRozhdiestvenska)](https://github.com/ryo-ma/github-profile-trophy)
+[![trophy](https://github-profile-trophy.vercel.app/?username=YelyzavetaRozhdiestvenska)](https://github.com/ryo-ma/github-profile-trophy) -->
 
 </br>
-
-### :hammer_and_wrench: Languages and Tools :
 
 ### 🛠️ Programmiersprachen, Technologien & Tools
 
