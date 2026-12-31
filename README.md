@@ -71,8 +71,60 @@ Meine Leidenschaft gilt der Softwareentwicklung, neuen Technologien und kreative
  <img src="https://github.com/devicons/devicon/blob/master/icons/canva/canva-original.svg" title="IntelliJ IDEA" alt="IntelliJ IDEA" width="40" height="40"/>&nbsp;
   <img src="https://github.com/devicons/devicon/blob/master/icons/csharp/csharp-line.svg" title="IntelliJ IDEA" alt="IntelliJ IDEA" width="40" height="40"/>&nbsp;
   <img src="https://github.com/devicons/devicon/blob/master/icons/visualstudio/visualstudio-original.svg" title="IntelliJ IDEA" alt="IntelliJ IDEA" width="40" height="40"/>&nbsp;
-     
+     <!-- Microsoft 365 -->
+<img src="https://img.icons8.com/color/48/microsoft-office-365.png"
+     title="Microsoft 365 Admin Center"
+     alt="Microsoft 365"
+     width="40" height="40"/>
+
+<!-- .NET -->
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/dotnetcore/dotnetcore-original.svg"
+     title=".NET"
+     alt=".NET"
+     width="40" height="40"/>
+
+<!-- Microsoft SQL Server -->
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/microsoftsqlserver/microsoftsqlserver-original.svg"
+     title="Microsoft SQL Server"
+     alt="Microsoft SQL Server"
+     width="40" height="40"/>
+
+<!-- PowerShell -->
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/powershell/powershell-original.svg"
+     title="PowerShell"
+     alt="PowerShell"
+     width="40" height="40"/>
+
+<!-- Git -->
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg"
+     title="Git"
+     alt="Git"
+     width="40" height="40"/>
+
+<!-- NuGet -->
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nuget/nuget-original.svg"
+     title="NuGet"
+     alt="NuGet"
+     width="40" height="40"/>
  
+<!-- Microsoft Entra ID -->
+<img src="https://img.icons8.com/color/48/azure-active-directory.png"
+     title="Microsoft Entra ID"
+     alt="Microsoft Entra ID"
+     width="40" height="40"/>
+
+<!-- Active Directory -->
+<img src="https://img.icons8.com/color/48/active-directory.png"
+     title="Active Directory"
+     alt="Active Directory"
+     width="40" height="40"/>
+
+<!-- SharePoint -->
+<img src="https://img.icons8.com/color/48/microsoft-sharepoint-2019.png"
+     title="Microsoft SharePoint"
+     alt="SharePoint"
+     width="40" height="40"/>
+
 </div>
 
 ---
