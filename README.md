@@ -21,17 +21,23 @@
 
 <img src="https://www.publicdomainpictures.net/pictures/550000/velka/hond-teckel-computer.png" width="900" height="auto"/>
 
-### About Me :
+### 👩‍💻 Über mich
 
-I am a future Full Stack Developer from Ukraine <img src="https://media.giphy.com/media/GVdqiRZjAcYumSkCbT/giphy.gif" width="25">. Now I live in Germany in Dessau-Rosslau with my family.
+Ich komme aus der Ukraine 🇺🇦 und lebe mittlerweile in Deutschland.
 
-- 👨‍🎓 I'm currently studying to become a Fullstack developer at Goit
-- 👨‍🎓 I’m currently learning React Redux, React, Java Script, HTML5, Styled Components, CSS3, Type Script.
-- 📖 I love old cars and dogs.
-- 📖 I have many hobbies. But the goal of all my hobbies is the same - to make something beautiful with my own hands.
-- 🌎 I speak Ukrainian and Russian fluently, English - intermediate, German - B2.
-- 📫 Reach me by [email](mailto:alirr@ukr.net)
+Meine Leidenschaft gilt der Softwareentwicklung, neuen Technologien und kreativen Lösungen.
 
+- 🎓 Derzeit absolviere ich eine Umschulung zur Fachinformatikerin für Anwendungsentwicklung bei VBS Training.
+- 💼 Mein betriebliches Praktikum absolviere ich bei der ja-dialog GmbH.
+- 💻 Mein aktueller Schwerpunkt liegt auf C#, .NET, WPF, SQL und objektorientierter Programmierung.
+- 🚀 Ich interessiere mich für Softwarearchitektur, Datenbanken und die Entwicklung praxisorientierter Anwendungen.
+- 📚 In meiner Freizeit liebe ich Bücher, Autos – besonders Oldtimer – und natürlich Dackel. 🐾
+- 🎨 Ich bin ein kreativer Mensch und liebe es, eigene Ideen in die Realität umzusetzen.
+- 🌎 Sprachen:
+  - Ukrainisch und Russisch – fließend
+  - Deutsch – B2
+  - Englisch – gute berufsbezogene Kenntnisse
+- 📫 Kontakt: [E-Mail](mailto:alirr@ukr.net)
 ---
 
 ### 🏆Github Profile Trophy
@@ -59,7 +65,9 @@ I am a future Full Stack Developer from Ukraine <img src="https://media.giphy.co
    <img src="https://github.com/devicons/devicon/blob/master/icons/mysql/mysql-original-wordmark.svg" title="MySQL" alt="MySQL" width="40" height="40"/>&nbsp;
   <img src="https://github.com/devicons/devicon/blob/master/icons/bootstrap/bootstrap-original-wordmark.svg" title="Bootstrap" alt="Bootstrap" width="40" height="40"/>&nbsp;
   <img src="https://github.com/devicons/devicon/blob/master/icons/intellij/intellij-original.svg" title="IntelliJ IDEA" alt="IntelliJ IDEA" width="40" height="40"/>&nbsp;
- 
+ <img src="https://github.com/devicons/devicon/blob/master/icons/canva/canva-original.svg" title="IntelliJ IDEA" alt="IntelliJ IDEA" width="40" height="40"/>&nbsp;
+  <img src="https://github.com/devicons/devicon/blob/master/icons/csharp/csharp-line.svg" title="IntelliJ IDEA" alt="IntelliJ IDEA" width="40" height="40"/>&nbsp;
+  <img src="https://github.com/devicons/devicon/blob/master/icons/visualstudio/visualstudio-original.svg" title="IntelliJ IDEA" alt="IntelliJ IDEA" width="40" height="40"/>&nbsp;
      
  
 </div>
