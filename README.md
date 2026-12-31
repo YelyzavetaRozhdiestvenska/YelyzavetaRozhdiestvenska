@@ -19,7 +19,10 @@
   <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="30px"/>
 </h1>
 
-<img src="https://www.publicdomainpictures.net/pictures/550000/velka/hond-teckel-computer.png" width="900" height="auto"/>
+<div align="center">
+  <img src="./hond-teckel-computer.png" width="900" alt="Dackel am Computer"/>
+</div>
+
 
 ### 👩‍💻 Über mich
 
